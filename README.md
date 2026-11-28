@@ -2,6 +2,7 @@
 
 its a information site where you get to know about teh solar system.
 
+<img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/6108bef0-74b0-4cdb-b810-46d15d43082b" />
 
 ## what is has?
 
@@ -10,11 +11,16 @@ its a information site where you get to know about teh solar system.
 3. it provides u with the random facts
 4. it also shows u the information about the space missions
 
+<img width="1919" height="903" alt="image" src="https://github.com/user-attachments/assets/503ec997-8308-46a5-87a3-26c8a53df007" />
+
 
 ## how it works?
 
 there are sections and on the main interface as u open the site,
   there are options of teh differesnt sections tht u can reach without scrolling.
+
+  <img width="628" height="186" alt="image" src="https://github.com/user-attachments/assets/140bbd1e-7c19-45fd-b757-ab42220c8215" />
+
 
   ## wht i made it with?
 
