@@ -1,6 +1,6 @@
 ## space tour
 
-its a information site where you get to know about teh solar system.
+its a information site where you get to know about the solar system.
 
 <img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/6108bef0-74b0-4cdb-b810-46d15d43082b" />
 
