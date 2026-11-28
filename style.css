@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #020617;
+    background-image:
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(1px 1px at 80px 120px, white, transparent),
+        radial-gradient(2px 2px at 150px 60px, white, transparent),
+        radial-gradient(1px 1px at 220px 180px, white, transparent),
+        radial-gradient(2px 2px at 300px 90px, white, transparent),
+        radial-gradient(1px 1px at 380px 220px, white, transparent),
+        radial-gradient(2px 2px at 450px 40px, white, transparent);
+    background-size: 500px 300px;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 30px 20px;
+    background: #080d24;
+    border-bottom: 1px solid #222b4a;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #b9c2d9;
+    margin-bottom: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #7db7ff;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+section p {
+    max-width: 750px;
+    margin: 0 auto 15px;
+    color: #c5ccdd;
+}
+
+#home {
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#home h2 {
+    font-size: 48px;
+}
+
+#home a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: white;
+    color: #050816;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+#home a:hover {
+    background: #7db7ff;
+}
+
+#solar-system img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 20px 0;
+}
+
+#sun {
+    background: #080d24;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+#sun img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+#sun h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+#planets {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+#planets h2 {
+    grid-column: 1 / -1;
+}
+
+#planets > div {
+    background: #080d24;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #222b4a;
+}
+
+#planets img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+#planets h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+#planets > div:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+#facts {
+    text-align: left;
+}
+
+#facts h2 {
+    text-align: center;
+}
+
+#facts ul {
+    max-width: 700px;
+    margin: auto;
+    padding-left: 25px;
+}
+
+#facts li {
+    margin-bottom: 10px;
+    color: #c5ccdd;
+}
+
+#factButton {
+    display: block;
+    margin: 25px auto 10px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background: white;
+    color: #020617;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#factButton:hover {
+    background: #7db7ff;
+}
+
+#randomFact {
+    min-height: 30px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+#missions > div {
+    background: #080d24;
+    border: 1px solid #222b4a;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 750px;
+    border-radius: 10px;
+}
+
+#missions h3 {
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background: #080d24;
+    border-top: 1px solid #222b4a;
+}
+
+footer p {
+    color: #aeb7cc;
+}
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    #home h2 {
+        font-size: 36px;
+    }
+
+    #planets {
+        grid-template-columns: 1fr;
+    }
+
+    #planets img {
+        width: 150px;
+        height: 150px;
+    }
+
+    section {
+        padding: 50px 10px;
+    }
+}
