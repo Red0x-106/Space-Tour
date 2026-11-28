@@ -2,6 +2,8 @@
 
 its a information site where you get to know about the solar system.
 
+live at -> https://red0x-106.github.io/Space-Tour/
+
 <img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/6108bef0-74b0-4cdb-b810-46d15d43082b" />
 
 ## what is has?
